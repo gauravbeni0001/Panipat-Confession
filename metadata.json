@@ -1,0 +1,5 @@
+{
+  "name": "Panipat Confessions",
+  "description": "A hyper-local anonymous platform for honest, temporary experiences about places in Panipat, Haryana.",
+  "requestFramePermissions": ["geolocation"]
+}
