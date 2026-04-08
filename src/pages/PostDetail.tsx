@@ -59,6 +59,9 @@ export function PostDetail() {
       <Helmet>
         <title>{post.place_name} Experience | Panipat Confessions</title>
         <meta name="description" content={post.content_text?.substring(0, 160) || `Anonymous experience at ${post.place_name} in Panipat.`} />
+        <meta property="og:title" content={`Confession about ${post.place_name} | Panipat Confessions`} />
+        <meta property="og:description" content={post.content_text?.substring(0, 160)} />
+        {post.image_url && <meta property="og:image" content={post.image_url} />}
       </Helmet>
 
       <Link to="/" className="inline-flex items-center gap-3 text-zinc-500 hover:text-blue-600 transition-all font-black uppercase tracking-widest text-[10px] glass px-4 py-2">

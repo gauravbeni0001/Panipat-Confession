@@ -55,8 +55,10 @@ export function PlaceFeed() {
   return (
     <div className="relative min-h-screen">
       <Helmet>
-        <title>{placeName} Reviews in Panipat | Unfiltered Experiences</title>
-        <meta name="description" content={`Read honest, anonymous reviews and real experiences about ${placeName} in Panipat, Haryana.`} />
+        <title>{placeName} Reviews & Confessions | Panipat, Haryana</title>
+        <meta name="description" content={`Read honest, anonymous reviews and real experiences about ${placeName} in Panipat. See what people are saying about ${placeName} anonymously.`} />
+        <meta property="og:title" content={`${placeName} | Panipat Confessions`} />
+        <meta property="og:description" content={`Unfiltered experiences at ${placeName}, Panipat. Read and share anonymously.`} />
       </Helmet>
 
       {/* Animated Background Blobs */}

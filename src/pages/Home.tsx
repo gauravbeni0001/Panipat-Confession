@@ -117,8 +117,10 @@ export function Home() {
   return (
     <div className="relative min-h-screen">
       <Helmet>
-        <title>Panipat Confessions | Anonymous Hyper-Local Feed</title>
-        <meta name="description" content="Honest, temporary, and anonymous confessions about schools, cafes, and places in Panipat, Haryana." />
+        <title>Panipat Confessions | Anonymous Hyper-Local Feed & Reviews</title>
+        <meta name="description" content="The #1 anonymous platform for Panipat. Read and share honest, temporary experiences about schools, cafes, and places in Panipat, Haryana. Unfiltered and real." />
+        <meta property="og:title" content="Panipat Confessions | Anonymous Hyper-Local Feed" />
+        <meta property="og:description" content="Unfiltered stories from the heart of Haryana. Anonymous, Real, and Temporary." />
       </Helmet>
 
       {/* Animated Background Blobs */}

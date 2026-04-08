@@ -1,5 +1,5 @@
 {
   "name": "Panipat Confessions",
-  "description": "A hyper-local anonymous platform for honest, temporary experiences about places in Panipat, Haryana.",
+  "description": "The #1 anonymous hyper-local platform for Panipat. Share honest reviews, real experiences, and unfiltered stories about schools, cafes, and places in Panipat, Haryana.",
   "requestFramePermissions": ["geolocation"]
 }
